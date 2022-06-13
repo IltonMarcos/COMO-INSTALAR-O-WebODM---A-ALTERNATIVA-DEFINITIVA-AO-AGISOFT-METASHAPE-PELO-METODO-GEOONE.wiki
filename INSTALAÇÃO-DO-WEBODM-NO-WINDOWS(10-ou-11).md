@@ -18,8 +18,11 @@ BACK-END e SOFTWARES EXIGIDOS:
 
 SISTEMA: 
 
-    • Windows 10 (acima). Lembrando que será necessária a virtualização do sistema e a instalação do backend WSL2 e isso exigirá, no caso do Windows 11 64-bit: Home ou Pro a versão 21H2 ou mais novo, ou Enterprise/Education com as versões 21H2 ou mais novo; no caso do Windows 10 64-bit: pode ser Home ou Pro 21H1 com a build 19043 ou mais alta, ou Enterprise/Education 20H2 com build 19042 mais nova.
+    • Windows 10 (acima). 
+ Lembrando que será necessária a virtualização do sistema e a instalação do backend WSL2 e isso exigirá:
 
+- Para o Windows 11 64-bit: Home ou Pro a versão 21H2 ou mais novo, ou Enterprise/Education com as versões 21H2 ou mais novo;
+- Para o Windows 10 64-bit: pode ser Home ou Pro 21H1 com a build 19043 ou mais alta, ou Enterprise/Education 20H2 com build 19042 mais nova.
 
 HARDWARE:
 
