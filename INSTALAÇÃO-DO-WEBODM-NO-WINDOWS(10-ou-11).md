@@ -45,7 +45,9 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 ### 2. INSTALAÇÃO PELO MÉTODO MAIS SIMPLES
 
 
-#### PASSO 01: Habilite a virtualização do seu sistema
+#### PASSO 01: PREPARE O COMPUTADOR
+
+##### 1) Habilite a virtualização do seu sistema
 
 a) Para saber se a BIOS está virtualizada 
 
