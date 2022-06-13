@@ -1,0 +1,40 @@
+## ENCONTRANDO INFORMAÇÕES SEGURAS SOBRE O WebODM E OS REQUISITOS PARA SUA INSTALAÇÃO
+
+### O SITE OFICIAL
+
+Este é o link para o site oficial: [OPENDRONEMAP](https://www.opendronemap.org/webodm)
+
+No menu &quot;WebODM&quot;, você pode encontrar todas as instâncias do WebODM
+
+
+
+
+
+Dê uma lida em todo o conteúdo que você conseguir. Caso não tenha familiaridade com o inglês, clique com o botão direito do mouse em alguma área do texto da página e escolha traduzir para o português.
+
+  1.
+### DOCUMENTAÇÕES OFICIAIS
+
+No caso da instalação Manual(grátis) há dois tutoriais que podem ser seguidos segundo a documentação oficial:
+
+1. [MANUAL DE INSTALAÇÃO MAIS ATUALIZADO](https://github.com/OpenDroneMap/WebODM/#getting-started)
+2. [MANUAL DE INSTALAÇÃO MAIS EXPLICATIVO](https://docs.opendronemap.org/installation/#installation)
+
+Para este tutorial, vamos usar o primeiro link para o Windows e o segundo para Linux e MacOS.
+
+  1.
+### REQUISITOS GERAIS PARA INSTALAÇÃO NOS PRINCIPAIS SISTEMAS OPERACIONAIS
+
+Os requisitos para instalação do WebODM hoje (10-06-2022) podem ser resumidos da seguinte maneira, segundo a página oficial: [https://www.opendronemap.org/webodm/download](https://www.opendronemap.org/webodm/download) (A informação encontra-se no final desta página)
+
+![](RackMultipart20220609-1-dbstmi_html_b6f876d84b712619.png)
+
+Há algumas considerações sobre a informação acima:
+
+- Os requisitos mínimos servem apenas para você conhecer o software(não é o objetivo deste tutorial). O critério preferível deve ser os Requisitos recomendáveis.
+- Os requisitos descritos acima apreciam a instalação paga(fácil) que é muito melhor para quem possui Windows ou MacOS([Veja como instalar o WebODM nesse modo](https://youtu.be/PQK71p-xD0I)).
+
+Um breve comparativo das duas formas de instalação (Paga vs Manual):
+
+![](RackMultipart20220609-1-dbstmi_html_d5156418cdac6d.png)
+
