@@ -262,6 +262,8 @@ Outra de cor amarela avisando qual o endereço do WebODM no seu Navegador de int
 
 ### 6. TESTE O WEBODM
 
+Para realizar nosso teste, vamos reiniciar o computador e fazer como se estivéssemos num dia normal de trabalho. Siga também esses passos:
+
 
 
 
