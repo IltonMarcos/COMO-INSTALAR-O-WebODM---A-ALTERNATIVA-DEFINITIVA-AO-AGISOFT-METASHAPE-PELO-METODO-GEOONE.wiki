@@ -28,11 +28,13 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 
 => PC ou Notebook com processador de 64bits com possibilidade de virtualização.
 
-=> 16GB de memória RAM(recomenda-se mais, pois 4GB estará dedicado ao Docker Desktop).
+=> 16GB de memória RAM(recomenda-se mais), pois parte da memória estará dedicada ao Docker Desktop(veja documentação des app).
 
 => HD (preferivelmente um SSD) de 100GB acima(100GB é para processamentos pequenos).
 
-    • Atualmente não é exigido um Graphic Card(Placa de Vídeo).
+    • Não é exigido um Graphic Card(Placa de Vídeo).
+    • Não é possível instalar em sitemas de 32bits.
+
 
 
 
