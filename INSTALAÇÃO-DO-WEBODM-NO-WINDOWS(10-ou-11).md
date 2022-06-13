@@ -45,11 +45,14 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 Tanto no Windows 10 quanto no 11, duas formas fáceis de verificar as configurações de seu computador são:
 
 
-a) Clique com o botão direito do mouse sobre INICIAR [Bandeira do Windows](https://imgur.com/gallery/jNaDQjP)  e 
+a) Clique com o botão direito do mouse sobre INICIAR(Bandeira do Windows) e escolhas "SISTEMA".
 
 
 
+b) Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite "Informações do Sistema" e em "Resumo do Sistema".
 
+
+Faça a comparação com os itens requeridos (1).
 
 
 ### 3. INSTALAÇÃO PELO MÉTODO MAIS SIMPLES
@@ -77,6 +80,27 @@ b) Habilitação Pela UEFI (ou Bios):
 
 
 => Você também pode habilitar pelo PowerShell do Windows 10 ou do Terminal de Comandos do Windows 10. Lembre-se de acessá-los como Administrador - [CLIQUE AQUI](https://docs.microsoft.com/pt-br/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v).
+
+
+c) CHECK OS RECURSOS ATIVOS DO SISTEMA
+
+=> Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite "ativar ou desativar recursos do Windows"
+![](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Captura%20de%20Tela%20(2).png)
+
+=> Marque os recurso de Hyper-V, Maquina virtual e Subsistema(Certamente você terá que reiniciar a máquina após confirmar estes recursos)
+
+![](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/recursosAtivados.jpg)
+
+
+d) ATUALIZE O SISTEM
+
+=> Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite "Verificar se há atualização", clique em "Abrir".
+
+=> Clique em "Verificar se há atualizações"
+
+![](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/atualiza%C3%A7%C3%A3o.jpg)
+
+
 
 ---
 
