@@ -40,7 +40,7 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 
 
 ---
-#### 2. COMO VERIFICAR AS CONFIGURAÇÕES DO SEU COMPUTADOR
+### 2. COMO VERIFICAR AS CONFIGURAÇÕES DO SEU COMPUTADOR
 
 Tanto no Windows 10 quanto no 11, duas formas fáceis de verificar as configurações de seu computador são:
 
@@ -191,10 +191,78 @@ b) Pelo GIT GUI(Usando a Interface de usuário)
 
 Ambas são a mesma coisa, mas por uma questão visual usaremos a segunda. Para tanto proceda os seguintes passos:
 
-=> 
+=> Clique com o botão esquerdo do mouse no INICIAR(Bandeira do Windows) e digite "GIT GUI" e clique em abrir:
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2001.png)
+
+=> Na tela do GIT GUI, Clique em "CLONE EXISTING REPOSITORY":
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2002.jpg)
+
+=> Copie o endereço do repositório, este(https://github.com/OpenDroneMap/WebODM) e cole na URL do Git Gui:
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2003.jpg)
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2004.jpg)
+
+=> Escolha a unidade de disco em que você vai instalar e coloque o endereço dando o nome da nova pasta onde será instalado:
+
+-> LEMBRANDO QUE A UNIDADE DO SSD DEVE TER PELO MENOS 100GB LIVRES
+
+-> VOCÊ DEVE INSTALAR NO DIRETÓRIO RAIZ, FICANDO ASSIM: "X:\" + "NOMEDAPASTAQUESERÁCRIADA".
+
+No meu caso, vou instalar na Unidade "C:/" e o nome da pasta eu quero que seja "WebODM" - daí ficará assim: "C:\WebODM" (veja a imagem abaixo)
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2005.jpg)
+
+=> Em seguida clique em "CLONE" e o GIT buscará o WebODM no repositório:
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2006.jpg)
+
+=> Quando terminar de clonar aparecerá esta tela:
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2007.jpg)
+
+
+=> Clique em "Repository" e em seguida em "Git Bash" para o próximo passo:
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/git%20gui%2008.png)
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2009.jpg)
+
+=> Com o Bash do Git aberto, digite o comando "cd", dê um espaço e digite o endereço da pasta que você mandou criar. No meu caso ficará assim: "cd C:\WEBODM". Digite o comando e dê um ENTER:
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2010.jpg)
+ 
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2011.jpg)
+
+AGORA VAMOS INSTALAR O WEBODM:
+
+=> Ainda no Bash do Git, Digite o seguinte comando na linha de comando: "./webodm.sh start"(sem as aspas e sem espaço) e dê um ENTER.
+OBSERVE COMO FICARÁ:
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2012.jpg)
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2013.jpg)
+
+=> OBS: Esta parte demora um pouco mais que as anteriores e nesse intervalo, o Docker Desktop pode fazer o pedido de acesso à rede. Clique em Permitir.
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2014.jpg)
+
+=> Ao final, tudo dando certo, serão exibidas as seguintes mensagens no fim do Bash:
+
+Uma de cor verde:  "Congratulations!" - significa que tudo deu certo.
+
+Outra de cor amarela avisando qual o endereço do WebODM no seu Navegador de internet: "http://localhost:8000"
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2015.jpg)
+
+---
+
+### 6. TESTE O WEBODM
 
 
 
 
 
-### 6. TESTE DE PROCESSAMENTO DE IMAGENS DE DRONE
