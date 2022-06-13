@@ -1,7 +1,7 @@
 ## INSTALAÇÃO DO WEBODM NO WINDOWS(10 ou 11)
     
 
-1.  ### REQUISITOS E PREPARAÇÃO PARA INSTALAÇÃO
+###1. REQUISITOS E PREPARAÇÃO PARA INSTALAÇÃO
 
 
 **IMPORTANTE**: Estes requisitos podem mudar no decorrer da evolução do software, faz-se necessária, portanto, a verificação junto aos sites oficiais, tanto do [WebODM](https://www.opendronemap.org/webodm/download/), quanto dos listados abaixo. 
@@ -39,7 +39,7 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 
 
 
-2.  ### INSTALAÇÃO PELO MÉTODO MAIS SIMPLES
+###2. INSTALAÇÃO PELO MÉTODO MAIS SIMPLES
 
 
 
@@ -49,4 +49,4 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 
 
 
-3.  ### TESTE DE PROCESSAMENTO DE IMAGENS DE DRONE
+###3. TESTE DE PROCESSAMENTO DE IMAGENS DE DRONE
