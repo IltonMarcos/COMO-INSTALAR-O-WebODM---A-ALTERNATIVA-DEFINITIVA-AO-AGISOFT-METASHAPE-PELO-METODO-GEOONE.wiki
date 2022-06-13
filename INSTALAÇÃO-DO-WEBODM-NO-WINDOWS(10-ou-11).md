@@ -84,6 +84,7 @@ b) Habilitação Pela UEFI (ou Bios):
 ##### 3.2.  CHECK OS RECURSOS ATIVOS DO SISTEMA
 
 => Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite "ativar ou desativar recursos do Windows"
+
 ![](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Captura%20de%20Tela%20(2).png)
 
 => Marque os recurso de Hyper-V, Maquina virtual e Subsistema(Certamente você terá que reiniciar a máquina após confirmar estes recursos)
@@ -114,7 +115,12 @@ COM BASE NESTAS ORIENTAÇÕES DA PÁGINA OFICIAL, O DOCKER DESKTOP É SUFICIENTE
 
 - Windows users should install [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-windows) and 1) make sure Linux containers are enabled (Switch to Linux Containers...), 2) give Docker enough CPUs (default 2) and RAM (>4Gb, 16Gb better but leave some for Windows) by going to Settings -- Advanced, and 3) select where on your hard drive you want virtual hard drives to reside (Settings -- Advanced -- Images & Volumes).
  
-Sendo assim, baixe o [DOCKER DESKTOP AQUI](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe)
+=> Sendo assim, baixe o [DOCKER DESKTOP AQUI](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe)
+
+=> Dê um clique duplo no arquivo de instalação do Docker Desktop e quando o Windows pedir permissão, conceda para iniciar o Assistente de instalação.
+
+![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker01.jpg)
+
 
 
 
