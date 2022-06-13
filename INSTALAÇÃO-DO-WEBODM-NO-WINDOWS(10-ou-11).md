@@ -30,7 +30,7 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 
 => 16GB de memória RAM(recomenda-se mais), pois parte da memória estará dedicada ao Docker Desktop(veja documentação des app).
 
-=> HD (preferivelmente um SSD) de 100GB acima(100GB é para processamentos pequenos).
+=> HD (preferivelmente um SSD) de 120GB acima(100GB é para processamentos pequenos).
 
     • Não é exigido um Graphic Card(Placa de Vídeo).
     • Não é possível instalar em sitemas de 32bits.
