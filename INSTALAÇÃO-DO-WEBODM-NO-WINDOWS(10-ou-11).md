@@ -238,9 +238,6 @@ No meu caso, vou instalar na Unidade "C:/" e o nome da pasta eu quero que seja "
 - Com o Bash do Git aberto, digite o comando "cd", dê um espaço e digite o endereço da pasta que você mandou criar. No meu caso ficará assim: `cd C:\WEBODM` . Digite o comando e dê um ENTER:
 
 
-`  cd C:\WEBODM   `
-
-
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2010.jpg)
  
 
@@ -248,7 +245,7 @@ No meu caso, vou instalar na Unidade "C:/" e o nome da pasta eu quero que seja "
 
 AGORA VAMOS INSTALAR O WEBODM:
 
-- Ainda no Bash do Git, Digite o seguinte comando na linha de comando: "./webodm.sh start"(sem as aspas e sem espaço) e dê um ENTER.
+- Ainda no Bash do Git, Digite o seguinte comando na linha de comando: `./webodm.sh start` (sem as aspas e sem espaço) e dê um ENTER.
 OBSERVE COMO FICARÁ:
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2012.jpg)
@@ -263,7 +260,7 @@ OBSERVE COMO FICARÁ:
 
 Uma de cor verde:  "Congratulations!" - significa que tudo deu certo.
 
-Outra de cor amarela avisando qual o endereço do WebODM no seu Navegador de internet: "http://localhost:8000"
+Outra de cor amarela avisando qual o endereço do WebODM no seu Navegador de internet: `http://localhost:8000`
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2015.jpg)
 
@@ -293,9 +290,8 @@ Tornando todos os processos rodando(running), assim:
 **IMPORTANTE: O DOCKER DESKTOP DEVE ESTAR RODANDO O CONTAINER ENQUANTO O WEBODM ESTIVER EM USO!**
 
 
-#### 2. Abra o Navegador e entrar no WebODM cole o endereço http://localhost:8000 na barra de url e tecle ENTER. (Para o meu caso, usarei o firefox - atualizado) 
+#### 2. Abra o Navegador e entrar no WebODM cole o endereço `http://localhost:8000` na barra de url e tecle ENTER. (Para o meu caso, usarei o firefox - atualizado) 
 
-` http://localhost:8000 `
 
 ![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox01.jpg)
 
