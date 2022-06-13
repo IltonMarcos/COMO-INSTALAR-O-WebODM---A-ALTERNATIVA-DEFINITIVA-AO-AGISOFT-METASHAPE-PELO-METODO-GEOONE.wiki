@@ -235,7 +235,7 @@ No meu caso, vou instalar na Unidade "C:/" e o nome da pasta eu quero que seja "
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2009.jpg)
 
 
-- Com o Bash do Git aberto, digite o comando "cd", dê um espaço e digite o endereço da pasta que você mandou criar. No meu caso ficará assim: "cd C:\WEBODM". Digite o comando e dê um ENTER:
+- Com o Bash do Git aberto, digite o comando "cd", dê um espaço e digite o endereço da pasta que você mandou criar. No meu caso ficará assim: `cd C:\WEBODM` . Digite o comando e dê um ENTER:
 
 
 `  cd C:\WEBODM   `
