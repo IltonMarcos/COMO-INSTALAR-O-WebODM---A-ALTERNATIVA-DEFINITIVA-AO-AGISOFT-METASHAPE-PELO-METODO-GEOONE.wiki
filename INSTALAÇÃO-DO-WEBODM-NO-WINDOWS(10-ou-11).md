@@ -16,7 +16,7 @@
 => [GIT](https://git-scm.com/downloads)
 
 
-**SISTEMA: **
+**SISTEMA:**
 
 Lembrando que será necessária a virtualização do sistema e a instalação do backend WSL2 e isso exigirá:
 
