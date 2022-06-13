@@ -1,9 +1,10 @@
 # COMO INSTALAR O WebODM - A ALTERNATIVA DEFINITIVA AO AGISOFT METASHAPE NA METODOLOGIA DA GEOONE
 
+
+![ORTOFOTO COMPRIMIDO](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/044b4fae746f47eae4e9bf0019ed54fdozuAcdfLZlyDBLYU-2.jpeg)
+--- Ortofoto da Área do Projeto desenvolvido pela GeoOne para comparar o ortofoto gerado pelo WebODM com o do Agisoft Metashape ---
+
 ## [INTRODUÇÃO:](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/wiki/INTRODU%C3%87%C3%83O)
-
-
-![Área do Projeto desenvolvido pela GeoOne para comparar o WebODM com o Agisoft](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GeoOne.stl)
 
 
 ## ENCONTRANDO INFORMAÇÕES SEGURAS SOBRE O WebODM
