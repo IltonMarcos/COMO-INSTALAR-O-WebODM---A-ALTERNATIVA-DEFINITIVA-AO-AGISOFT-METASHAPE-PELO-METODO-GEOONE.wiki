@@ -7,7 +7,7 @@
 **IMPORTANTE**: Estes requisitos podem mudar no decorrer da evolução do software, faz-se necessária, portanto, a verificação junto aos sites oficiais, tanto do [WebODM](https://www.opendronemap.org/webodm/download/), quanto dos listados abaixo. 
 
 
-BACK-END e SOFTWARES EXIGIDOS:
+**BACK-END e SOFTWARES EXIGIDOS:**
 
 => [WSL 2](https://docs.microsoft.com/pt-br/windows/wsl/install). Um subsistema Linux no Windows
 
@@ -16,14 +16,15 @@ BACK-END e SOFTWARES EXIGIDOS:
 => [GIT](https://git-scm.com/downloads)
 
 
-SISTEMA: 
+**SISTEMA: **
 
 Lembrando que será necessária a virtualização do sistema e a instalação do backend WSL2 e isso exigirá:
 
 => Para o Windows 11 64-bit: Home ou Pro a versão 21H2 ou mais novo, ou Enterprise/Education com as versões 21H2 ou mais novo;
 => Para o Windows 10 64-bit: pode ser Home ou Pro 21H1 com a build 19043 ou mais alta, ou Enterprise/Education 20H2 com build 19042 mais nova.
 
-HARDWARE:
+
+**HARDWARE:**
 
 => PC ou Notebook com processador de 64bits com possibilidade de virtualização.
 
