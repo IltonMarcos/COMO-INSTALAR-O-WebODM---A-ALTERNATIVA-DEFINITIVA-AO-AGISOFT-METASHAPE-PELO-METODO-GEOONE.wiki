@@ -289,7 +289,7 @@ Tornando todos os processos rodando(running), assim:
 
 #### 2. Abra o Navegador e entrar no WebODM cole o endereço http://localhost:8000 na barra de url e tecle ENTER. (Para o meu caso, usarei o firefox - atualizado) 
 
-'http://localhost:8000'
+' http://localhost:8000 '
 
 ![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox01.jpg)
 
