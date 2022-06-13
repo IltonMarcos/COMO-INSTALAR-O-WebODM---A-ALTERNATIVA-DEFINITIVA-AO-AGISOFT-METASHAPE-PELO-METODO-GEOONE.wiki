@@ -92,7 +92,7 @@ c) CHECK OS RECURSOS ATIVOS DO SISTEMA
 ![](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/recursosAtivados.jpg)
 
 
-d) ATUALIZE O SISTEM
+d) ATUALIZE O SISTEMA
 
 => Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite "Verificar se há atualização", clique em "Abrir".
 
@@ -100,7 +100,7 @@ d) ATUALIZE O SISTEM
 
 ![](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/atualiza%C3%A7%C3%A3o.jpg)
 
-
+Se houver atualizações realize-as e reinicie o computador
 
 ---
 
