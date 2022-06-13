@@ -40,7 +40,7 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 
 
 ---
-### 2. COMO VERIFICAR AS CONFIGURAÇÕES DO SEU COMPUTADOR
+#### 2. COMO VERIFICAR AS CONFIGURAÇÕES DO SEU COMPUTADOR
 
 Tanto no Windows 10 quanto no 11, duas formas fáceis de verificar as configurações de seu computador são:
 
@@ -55,12 +55,11 @@ b) Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e di
 Faça a comparação com os itens requeridos (1).
 
 
-### 3. INSTALAÇÃO PELO MÉTODO MAIS SIMPLES
+### 3. PREPARE O COMPUTADOR
 
 
-#### PASSO 01: PREPARE O COMPUTADOR
 
-##### 1) Habilite a virtualização do seu sistema
+##### 3.1. Habilite a virtualização do seu sistema
 
 a) Para saber se a BIOS está virtualizada 
 
@@ -82,7 +81,7 @@ b) Habilitação Pela UEFI (ou Bios):
 => Você também pode habilitar pelo PowerShell do Windows 10 ou do Terminal de Comandos do Windows 10. Lembre-se de acessá-los como Administrador - [CLIQUE AQUI](https://docs.microsoft.com/pt-br/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v).
 
 
-c) CHECK OS RECURSOS ATIVOS DO SISTEMA
+##### 3.2.  CHECK OS RECURSOS ATIVOS DO SISTEMA
 
 => Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite "ativar ou desativar recursos do Windows"
 ![](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Captura%20de%20Tela%20(2).png)
@@ -92,7 +91,7 @@ c) CHECK OS RECURSOS ATIVOS DO SISTEMA
 ![](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/recursosAtivados.jpg)
 
 
-d) ATUALIZE O SISTEMA
+##### 3.3. ATUALIZE O SISTEMA
 
 => Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite "Verificar se há atualização", clique em "Abrir".
 
@@ -104,11 +103,27 @@ Se houver atualizações realize-as e reinicie o computador
 
 ---
 
-#### PASSO xx: PREPARE O COMPUTADOR
+#### 4. INSTALE OS PROGRAMAS NECESSÁRIOS
+
+Daqui em diante seguiremos o tutorial oficial que está [AQUI](https://github.com/OpenDroneMap/WebODM/#getting-started)
+
+
+##### 1) INSTALE O DOCKER PRIMEIRO:
+
+COM BASE NESTAS ORIENTAÇÕES DA PÁGINA OFICIAL, O DOCKER DESKTOP É SUFICIENTE PARA TODAS INSTANCIAS DO DOCKER.
+
+- Windows users should install [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-windows) and 1) make sure Linux containers are enabled (Switch to Linux Containers...), 2) give Docker enough CPUs (default 2) and RAM (>4Gb, 16Gb better but leave some for Windows) by going to Settings -- Advanced, and 3) select where on your hard drive you want virtual hard drives to reside (Settings -- Advanced -- Images & Volumes).
+ 
+Sendo assim, baixe o [DOCKER DESKTOP AQUI](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe)
+
+
+
+
 
 ##### 1) XXXXXXXXXXXXXXXXXXXXX
 
-O tutorial oficial preferível está [neste Link](https://github.com/OpenDroneMap/WebODM/#getting-started)
+### 3. TESTE DE PROCESSAMENTO DE IMAGENS DE DRONE
+
 
 
 ### 3. TESTE DE PROCESSAMENTO DE IMAGENS DE DRONE
