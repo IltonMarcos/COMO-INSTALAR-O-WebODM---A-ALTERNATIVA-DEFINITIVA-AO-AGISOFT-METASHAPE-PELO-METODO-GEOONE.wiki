@@ -1,3 +1,5 @@
+``
+
 ## INSTALAÇÃO DO WEBODM NO WINDOWS(10 ou 11)
     
 
@@ -48,11 +50,11 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 Tanto no Windows 10 quanto no 11, duas formas fáceis de verificar as configurações de seu computador são:
 
 
-a) Clique com o botão direito do mouse sobre INICIAR(Bandeira do Windows) e escolhas "SISTEMA".
+a) Clique com o botão direito do mouse sobre INICIAR(Bandeira do Windows) e escolhas `SISTEMA`.
 
 
 
-b) Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite "Informações do Sistema" e em "Resumo do Sistema".
+b) Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite `Informações do Sistema` e em `Resumo do Sistema`.
 
 
 Faça a comparação com os itens requeridos (1).
@@ -66,7 +68,7 @@ Faça a comparação com os itens requeridos (1).
 
 a) Para saber se a BIOS está virtualizada 
 
-- Clique com o botão direito do mouse sobre INICIAR(Bandeira do windows) e escolha "Gerenciador de Tarefas". Clique na ába "Desempenho", depois "CPU" e veja se a "Virtualização" está "Habilitada". 
+- Clique com o botão direito do mouse sobre INICIAR(Bandeira do windows) e escolha `Gerenciador de Tarefas`. Clique na ába `Desempenho`, depois `CPU` e veja se a `Virtualização` está `Habilitada`. 
 
 ![Gerenciador de Tarefas](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/gerenciador%20de%20tarefas.jpg)
 
@@ -75,7 +77,7 @@ Caso não esteja Habilitada vá para o item (b). Se Habilitada, vá para o item 
 
 b) Habilitação Pela UEFI (ou Bios): 
 
-=> O procedimento mais adequado de virtualização do sistema pela Bios é pesquisando como fazê-lo no modelo de sua placa-mãe. Em regra geral, reinicie o computador e na inicialização da BIOS tecle "Delete" para entrar na configuração. Em configuração, vá a Avançado, em seguida CPU e procure por virtualização. Nas opções, escolha Enabled. Salve e saia para reiniciar o computador já virtualizado.
+=> O procedimento mais adequado de virtualização do sistema pela Bios é pesquisando como fazê-lo no modelo de sua placa-mãe. Em regra geral, reinicie o computador e na inicialização da BIOS tecle `Delete` para entrar na configuração. Em configuração, vá a Avançado, em seguida CPU e procure por virtualização. Nas opções, escolha Enabled. Salve e saia para reiniciar o computador já virtualizado.
 
 [ENCONTRE AQUI UM TUTORIAL NO SITE DA MICROSOF QUE PODE AJUDÁ-LO](https://support.microsoft.com/pt-br/windows/habilitar-a-virtualiza%C3%A7%C3%A3o-windows-11-pcs-c5578302-6e43-4b4b-a449-8ced115f58e1)
  
@@ -86,7 +88,7 @@ b) Habilitação Pela UEFI (ou Bios):
 
 ##### 3.2.  CHECK OS RECURSOS ATIVOS DO SISTEMA
 
-- Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite "ativar ou desativar recursos do Windows"
+- Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite `ativar ou desativar recursos do Windows`
 
 ![](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Captura%20de%20Tela%20(2).png)
 
@@ -97,9 +99,9 @@ b) Habilitação Pela UEFI (ou Bios):
 
 ##### 3.3. ATUALIZE O SISTEMA
 
-- Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite "Verificar se há atualização", clique em "Abrir".
+- Clique com o botão esquerdo do mouse sobre INICIAR(Bandeira do Windows) e digite `Verificar se há atualização`, clique em `Abrir`.
 
-- Clique em "Verificar se há atualizações"
+- Clique em `Verificar se há atualizações`
 
 ![](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/atualiza%C3%A7%C3%A3o.jpg)
 
@@ -138,7 +140,7 @@ COM BASE NESTAS ORIENTAÇÕES DA PÁGINA OFICIAL, O DOCKER DESKTOP É SUFICIENTE
 
 ![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker04.jpg)
 
-- Na próxima tela(ver imagem abaixo), marque "I Accept the Terms" e clique em "Accept":
+- Na próxima tela(ver imagem abaixo), marque `I Accept the Terms` e clique em `Accept`:
 
 ![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker05.jpg)
 
@@ -150,7 +152,7 @@ COM BASE NESTAS ORIENTAÇÕES DA PÁGINA OFICIAL, O DOCKER DESKTOP É SUFICIENTE
 
 ![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker07.jpg)
 
-- OBSERVAÇÃO IMPORTANTE: Todas as configurações padrão do docker devem ser mantidas, mas houver em algum processamento do WebODM algum problema de memória ram, você pode corrigir acessando essas configurações em "Resources" -> "Advanced" e ver as orientações de como mudar a memória no arquivo "wslconfig"(link para o artigo oficial do Windows). 
+- OBSERVAÇÃO IMPORTANTE: Todas as configurações padrão do docker devem ser mantidas, mas houver em algum processamento do WebODM algum problema de memória ram, você pode corrigir acessando essas configurações em `Resources` -> `Advanced` e ver as orientações de como mudar a memória no arquivo `wslconfig`(link para o artigo oficial do Windows). 
 DEIXO UM TUTORIAL EM VÍDEO PARA VOCÊ FAZER ESSA MUDANÇA [AQUI](https://www.youtube.com/watch?v=e_3Fbwb2R0E&t=13s)
 
 ![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker07.jpg)
@@ -163,17 +165,19 @@ DEIXO UM TUTORIAL EM VÍDEO PARA VOCÊ FAZER ESSA MUDANÇA [AQUI](https://www.yo
 
 - Baixe o GIT [AQUI](https://git-scm.com/download/win)
 
-- Clique no instalador para dar início a instalação e dê as permissões para o instalador, este aparecerá com a tela conforme imagem abaixo, daí, clique em "Next" EM TODAS AS OPÇÕES:
+- Clique no instalador para dar início a instalação e dê as permissões para o instalador, este aparecerá com a tela conforme imagem abaixo, daí, clique em `Next` EM TODAS AS OPÇÕES:
 
 ![Instalação do GIT para o WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/git01.jpg)
 
-- Por fim, clique em "Install" e o Instalador procederá a instalação:
+- Por fim, clique em `Install` e o Instalador procederá a instalação:
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE)
 
 ![instalar Git para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/git03.jpg)
 
-=> Se tudo ocorreu tranquilo, desmarque as opções na tela final e clique em "Finish". O GIT está instalado.
+
+- Se tudo ocorreu tranquilo, desmarque as opções na tela final e clique em `Finish`. O GIT está instalado.
+
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/git04.jpg)
 
@@ -194,15 +198,15 @@ b) Pelo GIT GUI(Usando a Interface de usuário)
 
 Ambas são a mesma coisa, mas por uma questão visual usaremos a segunda. Para tanto proceda os seguintes passos:
 
-- Clique com o botão esquerdo do mouse no INICIAR(Bandeira do Windows) e digite "GIT GUI" e clique em abrir:
+- Clique com o botão esquerdo do mouse no INICIAR(Bandeira do Windows) e digite `GIT GUI` e clique em abrir:
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2001.png)
 
-- Na tela do GIT GUI, Clique em "CLONE EXISTING REPOSITORY":
+- Na tela do GIT GUI, Clique em `CLONE EXISTING REPOSITORY`:
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2002.jpg)
 
-- Copie o endereço do repositório, este(https://github.com/OpenDroneMap/WebODM) e cole na URL do Git Gui:
+- Copie o endereço do repositório, este ` https://github.com/OpenDroneMap/WebODM ` e cole na URL do Git Gui:
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2003.jpg)
 
@@ -212,13 +216,13 @@ Ambas são a mesma coisa, mas por uma questão visual usaremos a segunda. Para t
 
 -> LEMBRANDO QUE A UNIDADE DO SSD DEVE TER PELO MENOS 100GB LIVRES
 
--> VOCÊ DEVE INSTALAR NO DIRETÓRIO RAIZ, FICANDO ASSIM: "X:\" + "NOMEDAPASTAQUESERÁCRIADA".
+-> VOCÊ DEVE INSTALAR NO DIRETÓRIO RAIZ, FICANDO ASSIM: `X:\` + `NOMEDAPASTAQUESERÁCRIADA`.
 
-No meu caso, vou instalar na Unidade "C:/" e o nome da pasta eu quero que seja "WebODM" - daí ficará assim: "C:\WebODM" (veja a imagem abaixo)
+No meu caso, vou instalar na Unidade `C:/` e o nome da pasta eu quero que seja `WebODM` - daí ficará assim: `C:\WebODM` (veja a imagem abaixo)
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2005.jpg)
 
-- Em seguida clique em "CLONE" e o GIT buscará o WebODM no repositório:
+- Em seguida clique em `CLONE` e o GIT buscará o WebODM no repositório:
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2006.jpg)
 
@@ -227,7 +231,7 @@ No meu caso, vou instalar na Unidade "C:/" e o nome da pasta eu quero que seja "
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2007.jpg)
 
 
-- Clique em "Repository" e em seguida em "Git Bash" para o próximo passo:
+- Clique em `Repository` e em seguida em `Git Bash` para o próximo passo:
 
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/git%20gui%2008.png)
@@ -235,7 +239,7 @@ No meu caso, vou instalar na Unidade "C:/" e o nome da pasta eu quero que seja "
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2009.jpg)
 
 
-- Com o Bash do Git aberto, digite o comando "cd", dê um espaço e digite o endereço da pasta que você mandou criar. No meu caso ficará assim: `cd C:\WEBODM` . Digite o comando e dê um ENTER:
+- Com o Bash do Git aberto, digite o comando `cd`, dê um espaço e digite o endereço da pasta que você mandou criar. No meu caso ficará assim: `cd C:\WEBODM` . Digite o comando e dê um ENTER:
 
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2010.jpg)
@@ -274,7 +278,7 @@ Para realizar nosso teste, vamos reiniciar o computador e fazer como se estivés
 
 Quando o Docker Desktop ficar com a barra verde(canto esquerdo inferior) está pronto para uso.
 
-Mas pode ocorrer de o Docker Desktop não estar rodando o WebODM e então não vai funcionar. Você pode conferir no Docker - na aba "Containers" - e expandir os processos para ver quais estão rodando(running) ou não:
+Mas pode ocorrer de o Docker Desktop não estar rodando o WebODM e então não vai funcionar. Você pode conferir no Docker - na aba `Containers` - e expandir os processos para ver quais estão rodando(running) ou não:
 
 ![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker%20run01.jpg)
 
