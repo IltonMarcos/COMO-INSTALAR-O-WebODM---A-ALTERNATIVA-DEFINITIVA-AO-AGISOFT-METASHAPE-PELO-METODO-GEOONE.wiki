@@ -64,7 +64,7 @@ b) Habilitação Pela UEFI (ou Bios):
  
 
 
-=> Você também pode habilitar pelo 
+=> Você também pode habilitar pelo PowerShell do Windows 10 ou do Terminal de Comandos do Windows 10. Lembre-se de acessá-los como Administrador - [CLIQUE AQUI](https://docs.microsoft.com/pt-br/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v).
 
 
 
