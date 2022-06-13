@@ -316,7 +316,7 @@ Tornando todos os processos rodando(running), assim:
 ![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox05.jpg)
 
 
-#### 5. Faça um processamento de teste:
+## 7. FAÇA UM PROCESSAMENTO TESTE:
 
 ![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox07.jpg)
 
