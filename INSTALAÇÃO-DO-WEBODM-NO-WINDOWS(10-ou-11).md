@@ -119,8 +119,41 @@ COM BASE NESTAS ORIENTAÇÕES DA PÁGINA OFICIAL, O DOCKER DESKTOP É SUFICIENTE
 
 => Dê um clique duplo no arquivo de instalação do Docker Desktop e quando o Windows pedir permissão, conceda para iniciar o Assistente de instalação.
 
+=> Na página inicial, deixe as opções marcadas e clique em OK (Imagem abaixo)
+
 ![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker01.jpg)
 
+=> O Docker será Instalado automaticamente(imagem abaixo)
+
+![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker02.jpg)
+
+=> Quando terminar, o Assistente mostrará uma tela de confirmação(imagem abaixo)
+
+![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker03.jpg)
+
+=> Em sua Área de Trabalho, dê um clique duplo no atalho do Docker Desktop para inicia-lo pela primeira vez(imagem abaixo)
+
+![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker04.jpg)
+
+=> Na próxima tela(ver imagem abaixo), marque "I Accept the Terms" e clique em "Accept":
+
+![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker05.jpg)
+
+=> O Docker será iniciado e você pode ver o tutorial(clicando em Start...) ou pular o tutorial(clicando em Skip Tutorial):
+
+![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker06.jpg)
+
+=> Observe que no canto esquerdo inferior existe uma barra verde com o simbolo de uma baleia - isto significa que o Docker está Ativo e pronto pra uso. Já no canto superior direito há uma engrenagem - Clique nela para acessar as configurações do Docker:
+
+![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker07.jpg)
+
+=> OBSERVAÇÃO IMPORTANTE: Todas as configurações padrão do docker devem ser mantidas, mas houver em algum processamento do WebODM algum problema de memória ram, você pode corrigir acessando essas configurações em "Resources" -> "Advanced" e ver as orientações de como mudar a memória no arquivo "wslconfig"(link para o artigo oficial do Windows). 
+DEIXO UM TUTORIAL EM VÍDEO PARA VOCÊ FAZER ESSA MUDANÇA [AQUI](https://www.youtube.com/watch?v=e_3Fbwb2R0E&t=13s)
+
+![Instalar Docker Desktop para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker07.jpg)
+
+
+=> OBSERVAÇÃO IMPORTANTE: Deixe o Docker Desktop aberto para prosseguirmos na instalação. O WEBODM SÓ FUNCIONA COM O DOCKER DESKTOP ABERTO!
 
 
 
