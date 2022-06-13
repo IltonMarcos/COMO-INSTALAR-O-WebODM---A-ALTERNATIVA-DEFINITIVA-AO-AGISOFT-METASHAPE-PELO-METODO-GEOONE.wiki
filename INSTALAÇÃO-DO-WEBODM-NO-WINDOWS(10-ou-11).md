@@ -25,18 +25,18 @@
 
 Lembrando que será necessária a virtualização do sistema e a instalação do backend WSL2 e isso exigirá:
 
-=> Para o Windows 11 64-bit: Home ou Pro a versão 21H2 ou mais novo, ou Enterprise/Education com as versões 21H2 ou mais novo;
-=> Para o Windows 10 64-bit: pode ser Home ou Pro 21H1 com a build 19043 ou mais alta, ou Enterprise/Education 20H2 com build 19042 mais nova.
+- Para o Windows 11 64-bit: Home ou Pro a versão 21H2 ou mais novo, ou Enterprise/Education com as versões 21H2 ou mais novo;
+- Para o Windows 10 64-bit: pode ser Home ou Pro 21H1 com a build 19043 ou mais alta, ou Enterprise/Education 20H2 com build 19042 mais nova.
 
 ***
 
 **HARDWARE:**
 
-=> PC ou Notebook com processador de 64bits com possibilidade de virtualização.
+- PC ou Notebook com processador de 64bits com possibilidade de virtualização.
 
-=> 16GB de memória RAM(recomenda-se mais), pois parte da memória estará dedicada ao Docker Desktop(veja documentação des app).
+- 16GB de memória RAM(recomenda-se mais), pois parte da memória estará dedicada ao Docker Desktop(veja documentação des app).
 
-=> HD (preferivelmente um SSD) de 120GB acima(100GB é para processamentos pequenos).
+- HD (preferivelmente um SSD) de 120GB acima(100GB é para processamentos pequenos).
 
     • Não é exigido um Graphic Card(Placa de Vídeo).
     • Não é possível instalar em sitemas de 32bits.
@@ -66,7 +66,7 @@ Faça a comparação com os itens requeridos (1).
 
 a) Para saber se a BIOS está virtualizada 
 
-=> Clique com o botão direito do mouse sobre INICIAR(Bandeira do windows) e escolha "Gerenciador de Tarefas". Clique na ába "Desempenho", depois "CPU" e veja se a "Virtualização" está "Habilitada". 
+- Clique com o botão direito do mouse sobre INICIAR(Bandeira do windows) e escolha "Gerenciador de Tarefas". Clique na ába "Desempenho", depois "CPU" e veja se a "Virtualização" está "Habilitada". 
 
 ![Gerenciador de Tarefas](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/gerenciador%20de%20tarefas.jpg)
 
