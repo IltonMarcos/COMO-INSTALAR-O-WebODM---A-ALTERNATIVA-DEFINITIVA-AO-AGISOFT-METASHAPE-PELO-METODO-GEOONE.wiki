@@ -10,14 +10,14 @@
 
 **BACK-END e SOFTWARES EXIGIDOS:**
 
-'''
-=> [WSL 2](https://docs.microsoft.com/pt-br/windows/wsl/install). Um subsistema Linux no Windows
 
-=> [DOCKER DESKTOP](https://docs.docker.com/desktop/windows/install)
+- [WSL 2](https://docs.microsoft.com/pt-br/windows/wsl/install). Um subsistema Linux no Windows
 
-=> [GIT](https://git-scm.com/downloads)
+- [DOCKER DESKTOP](https://docs.docker.com/desktop/windows/install)
 
-'''
+- [GIT](https://git-scm.com/downloads)
+
+
 
 ***
 
