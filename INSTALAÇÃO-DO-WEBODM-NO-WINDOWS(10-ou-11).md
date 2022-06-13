@@ -264,7 +264,49 @@ Outra de cor amarela avisando qual o endereço do WebODM no seu Navegador de int
 
 Para realizar nosso teste, vamos reiniciar o computador e fazer como se estivéssemos num dia normal de trabalho. Siga também esses passos:
 
+#### 1. Inicie o DOCKER DESKTOP: 
+
+Quando o Docker Desktop ficar com a barra verde(canto esquerdo inferior) está pronto para uso.
+
+Mas pode ocorrer de o Docker Desktop não estar rodando o WebODM e então não vai funcionar. Você pode conferir no Docker - na aba "Containers" - e expandir os processos para ver quais estão rodando(running) ou não:
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker%20run01.jpg)
+
+Para colocar todos para rodar, expandir os processos e dar um Start(veja na imagem onde clicar):
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker%20run02.jpg)
+
+Tornando todos os processos rodando(running), assim:
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/docker%20run03.jpg)
 
 
+**IMPORTANTE: O DOCKER DESKTOP DEVE ESTAR RODANDO O CONTAINER ENQUANTO O WEBODM ESTIVER EM USO!**
 
+
+#### 2. Abra o Navegador e entrar no WebODM cole o endereço http://localhost:8000 na barra de url e tecle ENTER. (Para o meu caso, usarei o firefox - atualizado) 
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox01.jpg)
+
+#### 3. Caso seja a primeira vez que você abre o WebODM no seu navegador, crie um usuário.(Digite o nome de sua preferência e a senha)
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox03.jpg)
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox04.jpg)
+
+
+#### 4. Caso seja a primeira vez que você abre o WebODM no seu navegador, sugerimos que você adicione a página em favoritos para não precisar digitar o endereço toda vez que tiver de entrar.
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox05.jpg)
+
+
+#### 5. Faça um processamento de teste:
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox07.jpg)
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox08.jpg)
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox09.jpg)
+
+PARABÉNS! VOCÊ INSTALOU O WEBODM COM SUCESSO!
 
