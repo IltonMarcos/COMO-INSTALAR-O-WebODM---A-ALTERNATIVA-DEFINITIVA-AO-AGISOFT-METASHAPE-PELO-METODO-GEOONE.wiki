@@ -40,9 +40,19 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 
 
 ---
+### 2. COMO VERIFICAR AS CONFIGURAÇÕES DO SEU COMPUTADOR
+
+Tanto no Windows 10 quanto no 11, duas formas fáceis de verificar as configurações de seu computador são:
 
 
-### 2. INSTALAÇÃO PELO MÉTODO MAIS SIMPLES
+a) Clique com o botão direito do mouse sobre INICIAR( [Bandeira do Windows](https://imgur.com/gallery/jNaDQjP) ) e 
+
+
+
+
+
+
+### 3. INSTALAÇÃO PELO MÉTODO MAIS SIMPLES
 
 
 #### PASSO 01: PREPARE O COMPUTADOR
