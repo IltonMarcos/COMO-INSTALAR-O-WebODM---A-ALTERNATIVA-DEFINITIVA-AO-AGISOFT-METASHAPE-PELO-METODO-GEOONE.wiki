@@ -60,6 +60,10 @@ b) Habilitação Pela UEFI (ou Bios):
 
 => O procedimento mais adequado de virtualização do sistema pela Bios é pesquisando como fazê-lo no modelo de sua placa-mãe. Em regra geral, reinicie o computador e na inicialização da BIOS tecle "Delete" para entrar na configuração. Em configuração, vá a Avançado, em seguida CPU e procure por virtualização. Nas opções, escolha Enabled. Salve e saia para reiniciar o computador já virtualizado.
 
+[ENCONTRE AQUI UM TUTORIAL NO SITE DA MICROSOF QUE PODE AJUDÁ-LO](https://support.microsoft.com/pt-br/windows/habilitar-a-virtualiza%C3%A7%C3%A3o-windows-11-pcs-c5578302-6e43-4b4b-a449-8ced115f58e1)
+ 
+
+
 => Você também pode habilitar pelo 
 
 
