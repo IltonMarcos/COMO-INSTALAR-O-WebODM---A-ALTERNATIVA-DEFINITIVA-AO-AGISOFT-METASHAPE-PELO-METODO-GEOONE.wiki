@@ -70,10 +70,12 @@ b) Habilitação Pela UEFI (ou Bios):
 
 
 
+#### PASSO xx: PREPARE O COMPUTADOR
 
+##### 1) XXXXXXXXXXXXXXXXXXXXX
 
 O tutorial oficial preferível está [neste Link](https://github.com/OpenDroneMap/WebODM/#getting-started)
 
-
+-----
 
 ### 3. TESTE DE PROCESSAMENTO DE IMAGENS DE DRONE
