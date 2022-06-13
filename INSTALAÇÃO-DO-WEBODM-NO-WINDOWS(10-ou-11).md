@@ -45,4 +45,8 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 
 
 
+
+
+
+
 3.  ### TESTE DE PROCESSAMENTO DE IMAGENS DE DRONE
