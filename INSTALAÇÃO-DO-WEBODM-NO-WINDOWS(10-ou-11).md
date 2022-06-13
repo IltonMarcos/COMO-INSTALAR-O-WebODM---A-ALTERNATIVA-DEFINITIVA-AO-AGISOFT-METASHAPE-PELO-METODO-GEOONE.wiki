@@ -45,10 +45,28 @@ Lembrando que será necessária a virtualização do sistema e a instalação do
 ### 2. INSTALAÇÃO PELO MÉTODO MAIS SIMPLES
 
 
+#### PASSO 01: Habilite a virtualização do seu sistema
+
+a) Para saber se a BIOS está virtualizada 
+
+=> Clique com o botão direito do mouse sobre INICIAR(Bandeira do windows) e escolha "Gerenciador de Tarefas". Clique na ába "Desempenho", depois "CPU" e veja se a "Virtualização" está "Habilitada". 
+
+![Gerenciador de Tarefas](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/gerenciador%20de%20tarefas.jpg)
+
+Caso não esteja Habilitada vá para o item (b). Se Habilitada, vá para o item (c) abaixo. 
+
+
+b) Habilitação Pela UEFI (ou Bios): 
+
+=> O procedimento mais adequado de virtualização do sistema pela Bios é pesquisando como fazê-lo no modelo de sua placa-mãe. Em regra geral, reinicie o computador e na inicialização da BIOS tecle "Delete" para entrar na configuração. Em configuração, vá a Avançado, em seguida CPU e procure por virtualização. Nas opções, escolha Enabled. Salve e saia para reiniciar o computador já virtualizado.
+
+=> Você também pode habilitar pelo 
 
 
 
 
+
+O tutorial oficial preferível está [neste Link](https://github.com/OpenDroneMap/WebODM/#getting-started)
 
 
 
