@@ -9,7 +9,7 @@
 
 BACK-END e SOFTWARES EXIGIDOS:
 
-'-' [WSL 2](https://docs.microsoft.com/pt-br/windows/wsl/install). Um subsistema Linux no Windows
+=> [WSL 2](https://docs.microsoft.com/pt-br/windows/wsl/install). Um subsistema Linux no Windows
 
 '-' [DOCKER DESKTOP](https://docs.docker.com/desktop/windows/install)
 
