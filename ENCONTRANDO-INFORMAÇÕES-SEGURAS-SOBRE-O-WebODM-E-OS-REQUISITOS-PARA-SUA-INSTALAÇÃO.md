@@ -39,5 +39,5 @@ Há algumas considerações sobre a informação acima:
 
 Um breve comparativo das duas formas de instalação (Paga vs Manual):
 
-![](RackMultipart20220609-1-dbstmi_html_d5156418cdac6d.png)
+![](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/ComparativoPagoManual.jpg)
 
