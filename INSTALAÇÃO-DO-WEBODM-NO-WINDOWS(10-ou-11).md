@@ -156,13 +156,45 @@ DEIXO UM TUTORIAL EM VÍDEO PARA VOCÊ FAZER ESSA MUDANÇA [AQUI](https://www.yo
 => OBSERVAÇÃO IMPORTANTE: Deixe o Docker Desktop aberto para prosseguirmos na instalação. O WEBODM SÓ FUNCIONA COM O DOCKER DESKTOP ABERTO!
 
 
+##### 2) INSTALE O GIT EM SEGUIDA:
+
+=> Baixe o GIT [AQUI](https://git-scm.com/download/win)
+
+=> Clique no instalador para dar início a instalação e dê as permissões para o instalador, este aparecerá com a tela conforme imagem abaixo, daí, clique em "Next" EM TODAS AS OPÇÕES:
+
+![Instalação do GIT para o WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/git01.jpg)
+
+=> Por fim, clique em "Install" e o Instalador procederá a instalação:
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE)
+
+![instalar Git para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/git03.jpg)
+
+=> Se tudo ocorreu tranquilo, desmarque as opções na tela final e clique em "Finish". O GIT está instalado.
+
+![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/git04.jpg)
 
 
 
-##### 1) XXXXXXXXXXXXXXXXXXXXX
 
-### 3. TESTE DE PROCESSAMENTO DE IMAGENS DE DRONE
-
+---
 
 
-### 3. TESTE DE PROCESSAMENTO DE IMAGENS DE DRONE
+### 5. INSTALANDO O WEBODM
+
+#### 1) CLONE O WEBODM DO REPOSITÓRIO
+Há duas formas de fazer isso: 
+
+a) Pelo Bash do Git(esta é a forma do tutoria oficial) 
+
+b) Pelo GIT GUI(Usando a Interface de usuário)
+
+Ambas são a mesma coisa, mas por uma questão visual usaremos a segunda. Para tanto proceda os seguintes passos:
+
+=> 
+
+
+
+
+
+### 6. TESTE DE PROCESSAMENTO DE IMAGENS DE DRONE
