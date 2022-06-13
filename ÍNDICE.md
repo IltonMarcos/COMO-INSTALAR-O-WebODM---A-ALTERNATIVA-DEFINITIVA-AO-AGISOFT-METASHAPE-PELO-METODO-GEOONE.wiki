@@ -3,6 +3,9 @@
 ## [INTRODUÇÃO:](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/wiki/INTRODU%C3%87%C3%83O)
 
 
+![Área do Projeto desenvolvido pela GeoOne para comparar o WebODM com o Agisoft](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GeoOne.stl)
+
+
 ## ENCONTRANDO INFORMAÇÕES SEGURAS SOBRE O WebODM
     ----------------------------------------------
 
