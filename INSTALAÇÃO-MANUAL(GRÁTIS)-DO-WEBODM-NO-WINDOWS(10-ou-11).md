@@ -109,7 +109,7 @@ Se houver atualizações realize-as e reinicie o computador
 
 ---
 
-#### 4. INSTALE OS PROGRAMAS NECESSÁRIOS
+### 4. INSTALE OS PROGRAMAS NECESSÁRIOS
 
 Daqui em diante seguiremos o tutorial oficial que está [AQUI](https://github.com/OpenDroneMap/WebODM/#getting-started)
 
