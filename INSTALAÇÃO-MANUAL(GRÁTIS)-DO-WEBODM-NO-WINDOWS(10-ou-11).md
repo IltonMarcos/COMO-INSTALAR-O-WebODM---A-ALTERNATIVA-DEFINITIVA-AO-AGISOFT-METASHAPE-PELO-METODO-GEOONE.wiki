@@ -230,6 +230,7 @@ No meu caso, vou instalar na Unidade `C:/` e o nome da pasta eu quero que seja `
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2007.jpg)
 
+#### 2) ACESSE A PASTA ONDE FOI INSTALADO O WEBODM
 
 - Clique em `Repository` e em seguida em `Git Bash` para o próximo passo:
 
@@ -246,6 +247,10 @@ No meu caso, vou instalar na Unidade `C:/` e o nome da pasta eu quero que seja `
  
 
 ![Instalar GIT para WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/GIT%20GUI%2011.jpg)
+
+
+#### 3) INSTALE O WEBODM
+
 
 AGORA VAMOS INSTALAR O WEBODM:
 
