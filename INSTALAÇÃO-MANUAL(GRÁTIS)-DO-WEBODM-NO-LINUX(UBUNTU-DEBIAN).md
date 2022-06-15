@@ -61,6 +61,31 @@ ENTRE NO TERMINAL DO SO COMO SUPER-USUÁRIO:
 
 ---
 
+### ESCOLHA O FLAYVOR DA SUA DISTRO
+
+=> No caso do nosso tutorial, UBUNTU/DEBIAN:
+
+![Instalação do WebODM no Linux](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/UBUNTU%20e%20DEBIAN.jpg)
+
+### EXECUTE ESTES COMANDOS NO TERMINAL
+
+IMPORTANTE: EXECUTE NA SEQUÊNCIA EM QUE APARECEM, UM APÓS O OUTRO, SIMPLESMENTE COPIANDO, COLANDO, DANDO ` ENTER ` E ESPERANDO.
+
+OBSERVAÇÃO: NO ÚLTIMO COMANDO, ACRESCENTAREMOS A VERSÃO DO PYTHON QUE IREMOS USAR(NO CASO, A VERSÃO 3), PARA ISSO, ACRESCENTAREMOS UM "3" NO COMANDO ORIGINAL FICANDO ` python3-pip `
+
+`
+$ sudo apt update
+
+$ curl -fsSL https://get.docker.com -o get-docker.sh
+
+$ sh get-docker.sh
+
+$ sudo apt install -y git python python3-pip
+
+'
+
+
+
 
 
 
