@@ -145,8 +145,10 @@ No caso deste tutorial instalaremos o WebODM no usuário GeoOne mesmo, isto é, 
 3° ` ./webodm.sh start `
 
 
+**### FECHE IMEDIATAMENTE O TERMINAL, SEM EXECUTAR OUTRO COMANDO, SEM COLAR NADA E REINICIE O COMPUTADOR.**
 
 
+## TESTE O SEU WEBODM
 
 
 
