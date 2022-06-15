@@ -71,7 +71,7 @@ ENTRE NO TERMINAL DO SO COMO SUPER-USUÁRIO:
 
 **IMPORTANTE:** EXECUTE NA SEQUÊNCIA EM QUE APARECEM, UM APÓS O OUTRO, SIMPLESMENTE COPIANDO, COLANDO, DANDO ` ENTER ` E ESPERANDO.
 
-**OBSERVAÇÃO:** NO ÚLTIMO COMANDO, ACRESCENTAREMOS A VERSÃO DO PYTHON QUE IREMOS USAR(NO CASO, A VERSÃO 3), PARA ISSO, ACRESCENTAREMOS UM "3" NO COMANDO ORIGINAL FICANDO ` python3-pip `
+
 
 1° ` sudo apt update ` 
 
@@ -92,7 +92,14 @@ OBS: Caso ao executar o comando acima apareça o seguinte erro:
 
 3° ` sh get-docker.sh `
 
-4° ` sudo apt install -y git python python3-pip `
+**OBSERVAÇÃO:** NO ÚLTIMO COMANDO, O COMANDO ABAIXO, ACRESCENTAREMOS A VERSÃO DO PYTHON QUE IREMOS USAR(NO CASO, A VERSÃO 3), PARA ISSO, VAMOS 
+REMOVER A PALAVRA `python ` E ACRESCENTAREMOS UM "3" NO FINAL DO COMANDO ORIGINAL: (veja execute o comando abaixo)
+
+
+4° ` apt install -y git python3-pip `
+
+
+
 
 
 
