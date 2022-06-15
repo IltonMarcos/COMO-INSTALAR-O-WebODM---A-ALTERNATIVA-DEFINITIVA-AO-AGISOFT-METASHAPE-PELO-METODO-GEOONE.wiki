@@ -25,8 +25,11 @@ Nas palavras do tutorial oficial:
 "Existem quatro programas que precisam ser instalados: 
 
  -> Docker
+
  -> Git
+
  -> Python (2 ou 3)
+
  -> Pip
 
 Não podemos cobrir o processo de instalação para todas as distribuições Linux existentes, então limitaremos as instruções àquelas que são distribuições oficialmente suportadas pelo docker. Em todos os casos, é apenas uma questão de abrir um prompt de terminal e digitar alguns comandos."
