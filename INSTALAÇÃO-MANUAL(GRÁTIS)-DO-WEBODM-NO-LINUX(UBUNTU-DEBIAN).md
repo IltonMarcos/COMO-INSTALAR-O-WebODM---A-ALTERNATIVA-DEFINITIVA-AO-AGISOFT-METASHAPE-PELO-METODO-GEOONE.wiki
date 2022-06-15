@@ -77,6 +77,14 @@ ENTRE NO TERMINAL DO SO COMO SUPER-USUÁRIO:
 
 2° ` curl -fsSL https://get.docker.com -o get-docker.sh `
 
+OBS: Caso ao executar o comando acima apareça o seguinte erro:
+
+![Instalação do WebODM no Linux](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/erro%20curl.jpg)
+
+Resolva como indica o próprio sistema - instalando o Curl - digite no terminal ` sudo apt install curl ` e ENTER.
+Agora volte a aplicar o comando acima, isto é, o 2°.
+
+
 3° ` sh get-docker.sh `
 
 4° ` sudo apt install -y git python python3-pip `
