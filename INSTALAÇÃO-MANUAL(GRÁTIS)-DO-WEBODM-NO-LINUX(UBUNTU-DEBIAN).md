@@ -73,16 +73,14 @@ IMPORTANTE: EXECUTE NA SEQUÊNCIA EM QUE APARECEM, UM APÓS O OUTRO, SIMPLESMENT
 
 OBSERVAÇÃO: NO ÚLTIMO COMANDO, ACRESCENTAREMOS A VERSÃO DO PYTHON QUE IREMOS USAR(NO CASO, A VERSÃO 3), PARA ISSO, ACRESCENTAREMOS UM "3" NO COMANDO ORIGINAL FICANDO ` python3-pip `
 
-`
-$ sudo apt update
+` sudo apt update `
 
-$ curl -fsSL https://get.docker.com -o get-docker.sh
+` curl -fsSL https://get.docker.com -o get-docker.sh `
 
-$ sh get-docker.sh
+` sh get-docker.sh `
 
-$ sudo apt install -y git python python3-pip
+` sudo apt install -y git python python3-pip `
 
-'
 
 
 
