@@ -99,7 +99,50 @@ REMOVER A PALAVRA `python ` E ACRESCENTAREMOS UM "3" NO FINAL DO COMANDO ORIGINA
 4° ` apt install -y git python3-pip `
 
 
+---
 
+## PASSO 02: INSTALANDO UM REQUISITO ADICIONAL
+
+---
+VOCÊ PODE PRECISAR INSTALAR ESSE COMPLEMENTO "DOCKER COMPOSE":
+Nas palavras do tutorial oficial "Além dos três programas acima, o script **dockercompose** também é necessário. Às vezes já está instalado com o docker, mas às vezes não é."
+
+Instale-o com um único comando:
+
+1° ` sudo pip install docker-compose `
+
+Então o Docker-Compose foi instalado na sua versão mais atual.
+
+
+---
+
+## PASSO 03: BAIXAR E INICIAR O WebODM
+
+---
+Chegamos no último passo da instalação
+
+
+![Instalação do WebODM no Linux](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/Baixar%20e%20iniciar%20o%20WebODM.jpg)
+
+
+### CLONE O WEBODM
+
+IMPORTANTE: ANTES DE CLONAR, SAIBA QUE A PASTA EM QUE VOCÊ ESTIVER NO TERMINAL PARA EXECUTAR O COMANDO, SERÁ O LOCAL ONDE FICARÁ INSTALADO O WEBODM. 
+No caso deste tutorial instalaremos o WebODM no usuário GeoOne mesmo, isto é, onde já estávamos. Veja na imagem abaixo o local(em amarelo) e o comando executado(em magenta):
+
+![Instalação do WebODM no Linux](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/Baixar%20e%20iniciar%20o%20WebODM%2002.jpg)
+
+=> Segue o primeiro comando:
+
+1° ` git clone https://github.com/OpenDroneMap/WebODM `
+
+=> Entre na Pasta criada para o repositório, simplesmente digitando o próximo comando:
+
+2° ` cd WebODM `
+
+=> Instale o WebODM com o próximo comando:
+
+3° ` ./webodm.sh start `
 
 
 
