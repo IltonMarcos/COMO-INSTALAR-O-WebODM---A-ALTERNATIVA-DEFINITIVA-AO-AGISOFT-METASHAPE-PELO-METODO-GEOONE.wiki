@@ -175,7 +175,7 @@ No caso deste tutorial instalaremos o WebODM no usuário GeoOne mesmo, isto é, 
 
 #### 4. FAÇA UM PROCESSAMENTO TESTE:
 
-![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox07.jpg)
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/Firefox07b.jpg)
 
 ![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox08.jpg)
 
