@@ -147,9 +147,43 @@ No caso deste tutorial instalaremos o WebODM no usuário GeoOne mesmo, isto é, 
 
 **### FECHE IMEDIATAMENTE O TERMINAL, SEM EXECUTAR OUTRO COMANDO, SEM COLAR NADA E REINICIE O COMPUTADOR.**
 
+---
+
 
 ## TESTE O SEU WEBODM
 
+**IMPORTANTE: COM ESSA INSTALAÇÃO, O DOCKER DEVE ESTAR RODANDO AUTOMATICAMENTE ASSIM QUE O SEU LINUX FOR INICIADO - O WEBODM SÓ FUNCIONARÁ COM O DOCKER ATIVO!**
+
+#### 1. Abra o Navegador e entrar no WebODM cole o endereço `http://localhost:8000` na barra de url e tecle ENTER. (Para o meu caso, usarei o firefox - atualizado) 
+
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox01.jpg)
+
+
+
+#### 2. Caso seja a primeira vez que você abre o WebODM no seu navegador, crie um usuário.(Digite o nome de sua preferência e a senha)
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox03.jpg)
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox04.jpg)
+
+
+#### 3. Caso seja a primeira vez que você abre o WebODM no seu navegador, sugerimos que você adicione a página em favoritos para não precisar digitar o endereço toda vez que tiver de entrar.
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox05.jpg)
+
+
+#### 4. FAÇA UM PROCESSAMENTO TESTE:
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox07.jpg)
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox08.jpg)
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE/blob/main/Firefox09.jpg)
+
+---
+
+PARABÉNS! VOCÊ INSTALOU O WEBODM COM SUCESSO!
 
 
 
