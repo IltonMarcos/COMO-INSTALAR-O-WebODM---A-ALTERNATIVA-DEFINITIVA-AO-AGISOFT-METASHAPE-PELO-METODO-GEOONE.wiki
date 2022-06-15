@@ -83,11 +83,11 @@ OBS: Caso ao executar o comando acima apareça o seguinte erro:
 
 - Resolva como indica o próprio sistema - instalando o Curl - digite no terminal ` sudo apt install curl ` e ENTER.
 
-![Instalação do WebODM no Linux](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/erro%20curl%2002.jpg)
-
 - Digite `y ` para confirmar que quer continuar a instalação e tecle ENTER.
 
-- Agora volte a aplicar o comando acima, isto é, o 2°.
+![Instalação do WebODM no Linux](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/erro%20curl%2002.jpg)
+
+- Agora volte a aplicar o comando acima, isto é, o 2° ` curl -fsSL https://get.docker.com -o get-docker.sh `.
 
 
 3° ` sh get-docker.sh `
