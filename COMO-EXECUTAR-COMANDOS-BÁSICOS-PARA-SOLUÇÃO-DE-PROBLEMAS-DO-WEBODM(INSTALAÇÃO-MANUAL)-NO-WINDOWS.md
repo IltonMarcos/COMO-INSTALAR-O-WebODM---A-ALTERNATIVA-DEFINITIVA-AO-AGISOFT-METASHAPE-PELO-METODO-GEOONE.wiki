@@ -32,7 +32,7 @@
 
 - f) COMANDDO PARA ARMAZENAR OS RESULTADOS DO PROCESSAMENTO NUMA PASTA ESPECIFICADA EM VEZ DA PASTA PADRÃO(que é dentro do Docker)
 
-` ./webodm.sh restart --media-dir C:/caminho/daPastaDe/resultados_webodm
+` ./webodm.sh restart --media-dir C:/caminho/daPastaDe/resultados_webodm  `
 
 
 - g) Existem vários outros comandos que você pode usar, juntamente com diferentes sinalizadores. Os sinalizadores são parâmetros passados ​​para o comando ./webodm.sh e geralmente são prefixados com “–”. O sinalizador de porta , por exemplo, instrui o WebODM a usar uma porta de rede diferente:
@@ -47,16 +47,17 @@
 **## II - ONDE EXECUTAR OS COMANDOS**
 
 
-### 1. ABRA O `DOCKER` E O MANTENHA RODANDO O WEBODM
+### 1. NO WINDOWS, ABRA O `DOCKER` E O MANTENHA RODANDO O WEBODM
 
+NO WINDOWS:
 ![Atualizando o WebODM Manual](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/ATUALIZANDO%20WEBODM%20NO%20WINDOWS.jpg)
 
 
-### 2. ABRA O ` GIT BASH `
+### 2. ABRA O TERMINAL PARA INSERIR OS COMANDOS. NO WINDOWS USE O ` GIT BASH `, NO LINUX E MACOS, USE O TERMINAL.
 
 ![Atualização do Webodm](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/ABRIR%20O%20GIT%20BASH.png)
 
-### 3. NO ` GIT BASH `, ENTRE NA PASTA ONDE VOCÊ INSTALOU SEU WEBODM DENTRO DO SEU HD/SSD (No meu caso: C:\WebODM). Para isso use o comando `cd ` ficando assim para mim: 
+### 3. NO TERMINAL (WINDOWS, ` GIT BASH `), ENTRE NA PASTA ONDE VOCÊ INSTALOU SEU WEBODM DENTRO DO SEU HD/SSD (No meu caso: C:\WebODM). Para isso use o comando `cd ` ficando assim para mim: 
 
 `cd C:\WebODM `
 
@@ -67,11 +68,13 @@ Digite o comando "cd X:\SEULOCALDEINSTALAÇÃODOWEBODM" e tecle "ENTER"
 
 ![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/comando%20cd%20no%20git%20bash.jpg)
 
-### 4. AINDA NO ` GIT BASH `, COPIE O COMANDO QUE VOCÊ QUER UTILIZAR(LISTA DOS COMANDOS NO TÓPICO I-) E COLE NO GIT BASH E TECLE "ENTER"(para meu exemplo, usarei o comando para atualização do WebODM): 
+### 4. AINDA NO TERMINAL (NO WINDOWS, ` GIT BASH `), COPIE O COMANDO QUE VOCÊ QUER UTILIZAR(LISTA DOS COMANDOS NO TÓPICO I-) E COLE NO GIT BASH E TECLE "ENTER"(para meu exemplo, usarei o comando para atualização do WebODM): 
 
 ![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/ATUALIZANDO%20WEBODM%20NO%20WINDOWS%202.jpg)
 
 OBS: Para executar qualquer outro comando, basta fazer o mesmo: Copiar, colar no GIT BASH como feito acima, teclar "ENTER" e aguardar.
+
+Ilton Freitas
 
 Visite a www.geoone.com.br
 
