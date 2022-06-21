@@ -9,42 +9,42 @@
 
 
 
-**## RESUMO DOS COMANDOS BÁSICOS PARA SOLUÇÃO DE PROBLEMAS:**
+**## I - RESUMO DOS COMANDOS BÁSICOS PARA SOLUÇÃO DE PROBLEMAS:**
 
 
-- COMANDO PARA INICIAR O WEBODM E CONFIGURAR UM NÓ DE PROCESSAMENTO PADRÃO (node-odm-1):
+- a) COMANDO PARA INICIAR O WEBODM E CONFIGURAR UM NÓ DE PROCESSAMENTO PADRÃO (node-odm-1):
 ` ./webodm.sh start  `
 
-- COMANDO PARA PARAR O WEBODM:
+- b) COMANDO PARA PARAR O WEBODM:
 ` ./webodm.sh stop  `
 
-- COMANDO PARA REINICIAR O WEBODM: (útil se as coisas ficarem travadas)
+- c) COMANDO PARA REINICIAR O WEBODM: (útil se as coisas ficarem travadas)
 
 ` ./webodm.sh restart  `
 
-- COMANDO PARA REDEFINIR A SENHA DE USUÁRIO ADMINISTRADO SE VOCÊ A ESQUECER:
+- d) COMANDO PARA REDEFINIR A SENHA DE USUÁRIO ADMINISTRADO SE VOCÊ A ESQUECER:
 
 ` ./webodm.sh resetadminpassword newpass  `
 
-- COMANDO PARA ATUALIZAR TODO O WEBODM:
+- e) COMANDO PARA ATUALIZAR TODO O WEBODM:
 
 ` ./webodm.sh update  `
 
-- COMANDDO PARA ARMAZENAR OS RESULTADOS DO PROCESSAMENTO NUMA PASTA ESPECIFICADA EM VEZ DA PASTA PADRÃO(que é dentro do Docker)
+- f) COMANDDO PARA ARMAZENAR OS RESULTADOS DO PROCESSAMENTO NUMA PASTA ESPECIFICADA EM VEZ DA PASTA PADRÃO(que é dentro do Docker)
 
 ` ./webodm.sh restart --media-dir C:/caminho/daPastaDe/resultados_webodm
 
 
-- Existem vários outros comandos que você pode usar, juntamente com diferentes sinalizadores. Os sinalizadores são parâmetros passados ​​para o comando ./webodm.sh e geralmente são prefixados com “–”. O sinalizador de porta , por exemplo, instrui o WebODM a usar uma porta de rede diferente:
+- g) Existem vários outros comandos que você pode usar, juntamente com diferentes sinalizadores. Os sinalizadores são parâmetros passados ​​para o comando ./webodm.sh e geralmente são prefixados com “–”. O sinalizador de porta , por exemplo, instrui o WebODM a usar uma porta de rede diferente:
 
 ` ./webodm.sh start --port 80  `
 
-- COMANDO PARA VER TODAS AS OPÇÕES DE AJUDA:
+- h) COMANDO PARA VER TODAS AS OPÇÕES DE AJUDA:
 
 ` ./webodm.sh --help  `
 
 
-**## ONDE EXECUTAR OS COMANDOS**
+**## II - ONDE EXECUTAR OS COMANDOS**
 
 
 ### 1. ABRA O `DOCKER` E O MANTENHA RODANDO O WEBODM
@@ -56,5 +56,21 @@
 
 ![Atualização do Webodm](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/ABRIR%20O%20GIT%20BASH.png)
 
-### 3. NO ` GIT BASH `, ENTRE NA PASTA ONDE VOCÊ INSTALOU SEU WEBODM DENTRO DO SEU HD/SSD (No meu caso: C:\WebODM)
+### 3. NO ` GIT BASH `, ENTRE NA PASTA ONDE VOCÊ INSTALOU SEU WEBODM DENTRO DO SEU HD/SSD (No meu caso: C:\WebODM). Para isso use o comando `cd ` ficando assim para mim: 
+
+`cd C:\WebODM `
+
+
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/git%20bash%20aberto.jpg)
+
+Digite o comando "cd X:\SEULOCALDEINSTALAÇÃODOWEBODM" e tecle "ENTER"
+
+https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/comando%20cd%20no%20git%20bash.jpg
+
+### 4. AINDA NO ` GIT BASH `, COPIE O COMANDO QUE VOCÊ QUER UTILIZAR(LISTA DOS COMANDOS NO TÓPICO I-) E COLE NO GIT BASH E TECLE "ENTER"(para meu exemplo, usarei o comando para atualização do WebODM): 
+
+
+
+
+
 
