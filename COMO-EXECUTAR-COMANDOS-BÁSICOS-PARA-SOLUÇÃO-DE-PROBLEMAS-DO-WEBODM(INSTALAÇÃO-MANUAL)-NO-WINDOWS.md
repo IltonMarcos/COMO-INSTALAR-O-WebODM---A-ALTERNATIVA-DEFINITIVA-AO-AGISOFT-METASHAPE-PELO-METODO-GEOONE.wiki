@@ -65,12 +65,14 @@
 
 Digite o comando "cd X:\SEULOCALDEINSTALAÇÃODOWEBODM" e tecle "ENTER"
 
-https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/comando%20cd%20no%20git%20bash.jpg
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/comando%20cd%20no%20git%20bash.jpg)
 
 ### 4. AINDA NO ` GIT BASH `, COPIE O COMANDO QUE VOCÊ QUER UTILIZAR(LISTA DOS COMANDOS NO TÓPICO I-) E COLE NO GIT BASH E TECLE "ENTER"(para meu exemplo, usarei o comando para atualização do WebODM): 
 
+![WebODM](https://github.com/IltonMarcos/COMO-INSTALAR-O-WebODM---A-ALTERNATIVA-DEFINITIVA-AO-AGISOFT-METASHAPE-PELO-METODO-GEOONE/blob/main/ATUALIZANDO%20WEBODM%20NO%20WINDOWS%202.jpg)
 
+OBS: Para executar qualquer outro comando, basta fazer o mesmo: Copiar, colar no GIT BASH como feito acima, teclar "ENTER" e aguardar.
 
-
+Visite a www.geoone.com.br
 
 
